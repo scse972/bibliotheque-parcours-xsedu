@@ -1,22 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:56:31.624Z",
-  "count": 1,
-  "parcours": [
-    {
-      "slug": "exemple-de-parcours-be54e1",
-      "designation": "Exemple de parcours",
-      "matieres": [
-        "Exemple"
-      ],
-      "niveauxClasse": [
-        "Terminale, première"
-      ],
-      "theme": "Exemple",
-      "observation": "Exemple de formulaire avec tous les types de questions",
-      "nbChapitres": 1,
-      "nbQuestions": 14,
-      "contributedBy": "xgrandjean",
-      "contributedAt": "2026-09-15T19:59:20.525Z"
-    }
-  ]
+  "generatedAt": "2026-12-26T23:48:31.901Z",
+  "count": 0,
+  "parcours": []
 }
