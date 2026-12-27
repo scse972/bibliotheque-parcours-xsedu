@@ -1,5 +1,313 @@
 {
-  "generatedAt": "2026-12-26T23:48:31.901Z",
-  "count": 0,
-  "parcours": []
+  "generatedAt": "2026-12-27T00:37:55.669Z",
+  "count": 19,
+  "parcours": [
+    {
+      "slug": "arbres-1515eba9",
+      "designation": "Arbres",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Terminale"
+      ],
+      "theme": "Algorithmique",
+      "observation": "Arbre binaire, taille et hauteur, classe Noeud, parcours préfixe, infixe, postfixe et en largeur, ABR",
+      "nbChapitres": 7,
+      "nbQuestions": 149,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:32:52.450Z"
+    },
+    {
+      "slug": "architecture-materielle-5264ba33",
+      "designation": "Architecture matérielle",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Terminale"
+      ],
+      "theme": "Architecture",
+      "observation": "Von Neumann, Harvard, types de mémoire, cache, systèmes sur puce",
+      "nbChapitres": 7,
+      "nbQuestions": 152,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:34:10.647Z"
+    },
+    {
+      "slug": "bases-de-donnees-et-sql-662532d8",
+      "designation": "Bases de données et SQL",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Terminale"
+      ],
+      "theme": "Bases de données",
+      "observation": "Modèle relationnel, requêtes SQL sur une table, contraintes d'intégrité, jointures, sujet type Bac",
+      "nbChapitres": 7,
+      "nbQuestions": 151,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:34:17.171Z"
+    },
+    {
+      "slug": "bible-qcm-du-bac-nsi-2a502817",
+      "designation": "Bible QCM du Bac NSI",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Terminale"
+      ],
+      "theme": "Bac",
+      "observation": "192 QCM sur tout le programme de terminale (plan du mémoire détaillé), et un examen blanc de 40 questions.",
+      "nbChapitres": 14,
+      "nbQuestions": 232,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:34:20.840Z"
+    },
+    {
+      "slug": "bible-qcm-du-bac-pratique-nsi-2026-12a948f5",
+      "designation": "Bible QCM du Bac pratique NSI 2026",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Terminale"
+      ],
+      "theme": "Bac",
+      "observation": "139 QCM : les 23 sujets pratiques 2026 en 6 chapitres, puis 3 bacs blancs guidés.",
+      "nbChapitres": 9,
+      "nbQuestions": 139,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:34:31.033Z"
+    },
+    {
+      "slug": "classes-et-objets-17e76fa7",
+      "designation": "Classes et objets",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Terminale"
+      ],
+      "theme": "Programmation objet",
+      "observation": "Classe, objet, constructeur, self, attributs, méthodes, attributs de classe et privés, objets reliés (listes chaînées)",
+      "nbChapitres": 7,
+      "nbQuestions": 148,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:34:40.391Z"
+    },
+    {
+      "slug": "demonstration-le-cheval-blanc-d-henri-iv-7f34fcf0",
+      "designation": "Démonstration : le cheval blanc d'Henri IV",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Terminale"
+      ],
+      "theme": "Démonstration",
+      "observation": "Visite guidée de l'application en 8 chapitres courts : les 7 modes, tous les types de questions et de corrections, des images, des tableaux et du code",
+      "nbChapitres": 8,
+      "nbQuestions": 72,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:34:45.557Z"
+    },
+    {
+      "slug": "differents-environnements-de-programmation-34aff9d5",
+      "designation": "Différents environnements de programmation",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Première",
+        "Terminale"
+      ],
+      "theme": "Programmation",
+      "observation": "Comprendre que chaque langage s’exécute dans un environnement différent :\nLinux → terminal, commandes système, exécution directe via python3 fichier.py ou node fichier.js.\nThonny → console interactive + éditeur de scripts Python.\nJavaScript → console du navigateur ou environnement Node.js.\nGitHub → gestion de version et dépôt distant.",
+      "nbChapitres": 7,
+      "nbQuestions": 162,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:34:05.574Z"
+    },
+    {
+      "slug": "graphes-48682385",
+      "designation": "Graphes",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Terminale"
+      ],
+      "theme": "Algorithmique",
+      "observation": "Vocabulaire, matrice et listes d'adjacence, parcours en largeur et en profondeur, connexité, Dijkstra",
+      "nbChapitres": 7,
+      "nbQuestions": 139,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:34:52.467Z"
+    },
+    {
+      "slug": "les-bases-309f251b",
+      "designation": "Les bases",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Première",
+        "Terminale"
+      ],
+      "theme": "Bases",
+      "observation": "Conversions binaires, hexadécimales et représentation des caractères (ASCII, Unicode)",
+      "nbChapitres": 7,
+      "nbQuestions": 242,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:33:00.553Z"
+    },
+    {
+      "slug": "les-indispensables-nsi-revisions-en-qcm-2f7ac78d",
+      "designation": "Les indispensables NSI : révisions en QCM",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Terminale"
+      ],
+      "theme": "Bac",
+      "observation": "240 QCM qui font réviser le cours : on choisit les bons raisonnements, pas seulement le bon résultat. Le chapitre 13 propose 24 cours piégés à corriger en une ligne.",
+      "nbChapitres": 13,
+      "nbQuestions": 264,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:34:56.984Z"
+    },
+    {
+      "slug": "les-structures-de-donnees-en-python-283f6c28",
+      "designation": "Les structures de données en Python",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Terminale"
+      ],
+      "theme": "Python",
+      "observation": "Les chaînes de caractères / Les listes / Les dictionnaires",
+      "nbChapitres": 4,
+      "nbQuestions": 100,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:35:02.539Z"
+    },
+    {
+      "slug": "memoire-de-terminale-7502e608",
+      "designation": "Mémoire de terminale",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Terminale"
+      ],
+      "theme": "Mémoire",
+      "observation": "Fiches de révision tenues au fil de l'année dans un carnet Capytale : chapitre unique, disponible mais non suivi jusqu'à la relève.",
+      "nbChapitres": 1,
+      "nbQuestions": 27,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:35:08.406Z"
+    },
+    {
+      "slug": "paradigmes-de-programmation-38b41fa2",
+      "designation": "Paradigmes de programmation",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Terminale"
+      ],
+      "theme": "Algorithmique",
+      "observation": "Impératif, fonctionnel, objet, complexité, diviser pour régner, glouton, dynamique, Boyer-Moore",
+      "nbChapitres": 7,
+      "nbQuestions": 142,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:35:14.195Z"
+    },
+    {
+      "slug": "piles-et-files-68e39bf1",
+      "designation": "Piles et files",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Terminale"
+      ],
+      "theme": "Structures de données",
+      "observation": "LIFO et FIFO, opérations, réalisation en Python, applications (pile d'appels, parenthèses, file avec deux piles)",
+      "nbChapitres": 7,
+      "nbQuestions": 165,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:35:20.156Z"
+    },
+    {
+      "slug": "programmer-en-python-3001f983",
+      "designation": "Programmer en Python",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Première",
+        "Terminale"
+      ],
+      "theme": "Python",
+      "observation": "Variables, types, conditions, boucles, fonctions, listes et tuples, premiers algorithmes sur les tableaux",
+      "nbChapitres": 3,
+      "nbQuestions": 67,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:33:58.628Z"
+    },
+    {
+      "slug": "recursivite-1d6e8123",
+      "designation": "Récursivité",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Terminale"
+      ],
+      "theme": "Algorithmique",
+      "observation": "Cas de base, terminaison, pile d'appels, écriture récursive, Fibonacci, mémoïsation",
+      "nbChapitres": 7,
+      "nbQuestions": 136,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:35:24.456Z"
+    },
+    {
+      "slug": "reseau-informatique-7df9ec5e",
+      "designation": "Réseau informatique",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Terminale"
+      ],
+      "theme": "Réseau",
+      "observation": "Adressage IP, protocoles, matériels réseau, TP Filius et sous-réseaux avancés",
+      "nbChapitres": 12,
+      "nbQuestions": 403,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:35:30.432Z"
+    },
+    {
+      "slug": "systeme-d-exploitation-5d1bf516",
+      "designation": "Système d'exploitation",
+      "matieres": [
+        "NSI"
+      ],
+      "niveauxClasse": [
+        "Terminale"
+      ],
+      "theme": "Système",
+      "observation": "Processus et états, ordonnancement, interblocage, commandes Linux, chemins",
+      "nbChapitres": 7,
+      "nbQuestions": 139,
+      "contributedBy": "scse972",
+      "contributedAt": "2026-12-27T00:35:34.445Z"
+    }
+  ]
 }
