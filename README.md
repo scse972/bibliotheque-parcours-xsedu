@@ -84,8 +84,8 @@ parcours à l'état Validé (`root.row.statut === 2`) sont acceptés.
   une pull request depuis le fork du contributeur — jamais en écriture directe
   sur `main`.
 - Le check automatique (`validate-pr.js`) rejette les fichiers malformés, trop
-  gros (> 2 Mo), incomplets, ou contenant des motifs manifestement dangereux
-  (`<script>`, gestionnaires `on...=`, liens `javascript:`). Ce n'est qu'un
+  gros (> 8 Mo), incomplets, ou contenant des motifs manifestement dangereux
+  (`<script>`, gestionnaires `on...=`, liens `javascript:`), hors des exemples de code. Ce n'est qu'un
   premier filtre — **le merge reste une décision humaine**.
 - `catalogue.json` n'est jamais modifié dans une PR : il est entièrement
   régénéré par `build-catalogue.yml` après chaque merge, ce qui évite les

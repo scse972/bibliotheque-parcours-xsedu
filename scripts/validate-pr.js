@@ -7,8 +7,28 @@
 
 const fs = require('fs');
 
-const MAX_SIZE_BYTES = 2 * 1024 * 1024; // 2 Mo
-const DANGEROUS_PATTERNS = [/<script/i, /on\w+\s*=/i, /javascript:/i];
+const MAX_SIZE_BYTES = 8 * 1024 * 1024; // 8 Mo : les images des questions voyagent avec le parcours
+// Cherchés dans chaque texte du parcours, HORS des exemples de code (bloc ``` ou `code`) : un cours de HTML ou de JavaScript en
+// est plein, et ils s'affichent sans jamais s'exécuter. Un gestionnaire « on…= » ne compte que dans une balise : « longueur = 3 »,
+// du Python, était pris pour l'un d'eux.
+const DANGEROUS_PATTERNS = [/<script/i, /<[a-z][^>]*[\s"'/]on[a-z]+\s*=/i, /javascript:/i];
+
+function horsDuCode(texte) {
+    return texte.replace(/^[ \t]*(`{3,}|~{3,})[^\n]*\n[\s\S]*?^[ \t]*\1[ \t]*$/gm, ' ').replace(/(?<!`)(`+)(?!`)[^\n]*?(?<!`)\1(?!`)/g, ' ');
+}
+
+function motifDangereux(valeur) {
+    if (typeof valeur === 'string') {
+        const texte = horsDuCode(valeur);
+        return DANGEROUS_PATTERNS.find((p) => p.test(texte)) || null;
+    }
+    if (!valeur || typeof valeur !== 'object') return null;
+    for (const v of Object.values(valeur)) {
+        const trouve = motifDangereux(v);
+        if (trouve) return trouve;
+    }
+    return null;
+}
 const SLUG_PATTERN = /^parcours\/[a-z0-9-]+\.json$/;
 
 let hasError = false;
@@ -43,7 +63,7 @@ for (const file of files) {
 
     const stat = fs.statSync(file);
     if (stat.size > MAX_SIZE_BYTES) {
-        fail(file, `taille ${(stat.size / 1024 / 1024).toFixed(2)} Mo dépasse la limite de 2 Mo`);
+        fail(file, `taille ${(stat.size / 1024 / 1024).toFixed(2)} Mo dépasse la limite de ${MAX_SIZE_BYTES / 1024 / 1024} Mo`);
         continue;
     }
 
@@ -116,15 +136,11 @@ for (const file of files) {
         continue;
     }
 
-    let hasDangerousPattern = false;
-    for (const pattern of DANGEROUS_PATTERNS) {
-        if (pattern.test(raw)) {
-            fail(file, `motif potentiellement dangereux détecté (${pattern}) — vérification manuelle requise avant merge`);
-            hasDangerousPattern = true;
-            break;
-        }
+    const motif = motifDangereux(json);
+    if (motif) {
+        fail(file, `motif potentiellement dangereux détecté (${motif}) — vérification manuelle requise avant merge`);
+        continue;
     }
-    if (hasDangerousPattern) continue;
 
     ok(file, `parcours "${row.designation}" (${meta.matieres.join(', ')} · ${meta.niveauxClasse.join(', ')}) — ${chapitres.length} chapitre(s), contribué par @${json.contributedBy}`);
 }
