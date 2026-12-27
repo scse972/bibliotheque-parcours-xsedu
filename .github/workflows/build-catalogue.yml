@@ -9,24 +9,37 @@ on:
 permissions:
   contents: write
 
+# Une seule mise à jour à la fois ; plusieurs parcours acceptés de suite : la dernière en attente suffit, elle les reprend tous.
+concurrency:
+  group: catalogue
+  cancel-in-progress: false
+
 jobs:
   build-catalogue:
     runs-on: ubuntu-latest
     steps:
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
+        with:
+          ref: main
 
-      - name: Régénérer catalogue.json
-        run: node scripts/build-catalogue.js
-
-      - name: Committer si le catalogue a changé
+      # Un parcours accepté pendant ce travail fait avancer main : on repart alors de main à jour et on refait le catalogue.
+      - name: Régénérer et committer catalogue.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add catalogue.json
-          if ! git diff --cached --quiet; then
+          for essai in 1 2 3 4 5 6 7 8; do
+            git fetch origin main
+            git reset --hard origin/main
+            node scripts/build-catalogue.js
+            git add catalogue.json
+            if git diff --cached --quiet; then
+              echo "catalogue.json inchangé — rien à committer."
+              exit 0
+            fi
             git commit -m "chore: régénération automatique du catalogue"
-            git push
-          else
-            echo "catalogue.json inchangé — rien à committer."
-          fi
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          echo "Le catalogue n'a pas pu être envoyé après 8 essais."
+          exit 1
